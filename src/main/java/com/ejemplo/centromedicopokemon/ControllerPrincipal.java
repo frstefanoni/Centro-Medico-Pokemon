@@ -5,11 +5,7 @@ import javafx.scene.control.Label;
 
 public class ControllerPrincipal {
 //Aqui iran todos lo @FXML
-
-
-
-
-
+    //masisi
 
 
 
