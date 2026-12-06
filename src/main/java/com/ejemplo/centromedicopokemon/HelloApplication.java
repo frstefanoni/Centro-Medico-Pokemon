@@ -12,7 +12,7 @@ public class HelloApplication extends Application {
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 800, 500);
-        stage.setTitle("Registro de Ficha Medica Pokemon");
+        stage.setTitle("Registro Ficha Medica Pokemon");
         stage.setScene(scene);
         stage.show();
     }

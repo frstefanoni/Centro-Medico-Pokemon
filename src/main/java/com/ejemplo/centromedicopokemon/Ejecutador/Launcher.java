@@ -1,5 +1,6 @@
-package com.ejemplo.centromedicopokemon;
+package com.ejemplo.centromedicopokemon.Ejecutador;
 
+import com.ejemplo.centromedicopokemon.HelloApplication;
 import javafx.application.Application;
 
 public class Launcher {
