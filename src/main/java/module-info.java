@@ -4,7 +4,6 @@ module com.ejemplo.centromedicopokemon {
     requires java.sql;
     requires java.desktop;
 
-    opens com.ejemplo.centromedicopokemon to javafx.fxml;
 
     opens com.ejemplo.centromedicopokemon.Aplication to javafx.fxml;
     exports com.ejemplo.centromedicopokemon.Aplication;

@@ -1,9 +1,7 @@
-package com.ejemplo.centrzomedicopokemon;
+package com.ejemplo.centromedicopokemon.Controller;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-
-import javax.swing.*;
 
 public class ControllerPrincipal {
 //Aqui iran todos lo @FXML
