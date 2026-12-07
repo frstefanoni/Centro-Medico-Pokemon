@@ -51,7 +51,7 @@
                   <Font size="18.0" />
                </font>
             </Label>
-            <Button fx:id="btnRegistrar" layoutX="137.0" layoutY="466.0" mnemonicParsing="false" onAction="#onRegistrarButton" prefHeight="25.0" prefWidth="87.0" text="Registrar" />
+            <Button fx:id="btnRegistrar" layoutX="119.0" layoutY="466.0" mnemonicParsing="false" onAction="#onRegistrarButton" prefHeight="25.0" prefWidth="110.0" text="Registrar" />
             <Button fx:id="btnEliminar" layoutX="364.0" layoutY="466.0" mnemonicParsing="false" onAction="#onEliminarButton" prefHeight="25.0" prefWidth="100.0" text="Eliminar" />
             <Button fx:id="btnModificar" layoutX="246.0" layoutY="466.0" mnemonicParsing="false" onAction="#onModificarButton" prefHeight="25.0" prefWidth="100.0" text="Modificar" />
             <Button fx:id="btnLimpiar" layoutX="484.0" layoutY="466.0" mnemonicParsing="false" onAction="#onLimpiarButton" prefHeight="25.0" prefWidth="110.0" text="Limpiar" />
