@@ -2,6 +2,7 @@ module com.ejemplo.centromedicopokemon {
     requires javafx.controls;
     requires javafx.fxml;
     requires java.sql;
+    requires java.desktop;
 
     opens com.ejemplo.centromedicopokemon to javafx.fxml;
 

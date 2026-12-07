@@ -1,10 +1,9 @@
-package com.ejemplo.centromedicopokemon;
+package com.ejemplo.centrzomedicopokemon;
 
 import javafx.fxml.FXML;
-import javafx.scene.control.CheckBox;
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.TextField;
-import javafx.scene.control.TitledPane;
+import javafx.scene.control.*;
+
+import javax.swing.*;
 
 public class ControllerPrincipal {
 //Aqui iran todos lo @FXML
@@ -19,6 +18,19 @@ public class ControllerPrincipal {
     @FXML private TextField txtAltura;
     @FXML private TextField txtSalud;
 
+
+    // Botones
+    @FXML
+    private void onRegistrarButton() {}
+
+    @FXML
+    private void onEliminarButton() {}
+
+    @FXML
+    private void onModificarButton() {}
+
+    @FXML
+    private void onLimpiarButton() {}
 
     // Entrenador
     @FXML private TextField getTxtNombre;
