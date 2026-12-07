@@ -1,4 +1,4 @@
-package com.ejemplo.centromedicopokemon;
+package com.ejemplo.centromedicopokemon.Aplication;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
