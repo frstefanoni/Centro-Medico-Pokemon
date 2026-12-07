@@ -1,9 +1,10 @@
 package com.ejemplo.centromedicopokemon;
 
 import javafx.fxml.FXML;
-import javafx.scene.control.*;
-
-import javax.swing.*;
+import javafx.scene.control.CheckBox;
+import javafx.scene.control.ComboBox;
+import javafx.scene.control.TextField;
+import javafx.scene.control.TitledPane;
 
 public class ControllerPrincipal {
 //Aqui iran todos lo @FXML
