@@ -5,7 +5,6 @@ import javafx.scene.control.*;
 
 public class ControllerPrincipal {
 //Aqui iran todos lo @FXML
-    //masisi
 
 // Datos comunes
     @FXML private ComboBox<String> cbTipo;
