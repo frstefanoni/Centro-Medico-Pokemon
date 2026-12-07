@@ -1,9 +1,7 @@
 package com.ejemplo.centromedicopokemon;
 
 import javafx.fxml.FXML;
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.Label;
-import javafx.scene.control.TextField;
+import javafx.scene.control.*;
 
 import javax.swing.*;
 
@@ -15,7 +13,36 @@ public class ControllerPrincipal {
     @FXML private ComboBox<String> cbTipo;
     @FXML private TextField txtCodigo;
     @FXML private TextField txtNombre;
-    @FXML
+    @FXML private ComboBox<String> cbNaturaleza;
+    @FXML private TextField txtPeso;
+    @FXML private TextField txtAltura;
+    @FXML private TextField txtSalud;
+
+
+    // Entrenador
+    @FXML private TextField getTxtNombre;
+    @FXML private TextField txtEntrenador;
+    @FXML private TextField txtRegion;
+    @FXML private TextField txtTelefono;
+
+
+    // Campos de PokemonAgua
+    @FXML private TextField paneAgua;
+    @FXML private TextField txtHidratacion;
+    @FXML private CheckBox chkEnvenenado;
+
+
+    // Campos de PokemonTierra
+    @FXML private TitledPane paneTierra;
+    @FXML private TextField txtDureza;
+    @FXML private CheckBox chkEnterrado;
+
+
+    // Campos de PokemonFantasma
+    @FXML private TitledPane paneFantasma;
+    @FXML private TextField txtTransparencia;
+    @FXML private CheckBox chkMaldicion;
+
 
 
 }
