@@ -1,20 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
 <?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" prefHeight="583.0" prefWidth="793.0" spacing="20.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.centromedicopokemon.ControllerPrincipal">
+<VBox alignment="CENTER" prefHeight="709.0" prefWidth="931.0" spacing="20.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.centromedicopokemon.ControllerPrincipal">
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
    <children>
-      <Pane prefHeight="568.0" prefWidth="754.0">
+      <Pane prefHeight="656.0" prefWidth="891.0">
          <children>
             <ComboBox fx:id="cmbTipo" layoutX="255.0" layoutY="181.0" prefWidth="150.0" promptText="Tipo De Pokemon" />
-            <TextField fx:id="txtCodigo" layoutX="46.0" layoutY="31.0" />
+            <TextField fx:id="txtCodigo" layoutX="13.0" layoutY="68.0" promptText="Codigo de Ingreso" />
+            <TextField fx:id="txtNombrePokemon" layoutX="13.0" layoutY="114.0" prefHeight="25.0" prefWidth="185.0" promptText="Ingrese el nombre del pokemon" />
+            <ComboBox fx:id="cmbNaturaleza" layoutX="537.0" layoutY="157.0" prefWidth="150.0" promptText="Tipo de naturaleza" />
+            <TextField fx:id="txtPeso" layoutX="482.0" layoutY="126.0" promptText="Peso (0.1 - 999.9 kg)" />
+            <TextField fx:id="txtAltura" layoutX="454.0" layoutY="308.0" promptText="Ingrese altura" />
+            <TextField fx:id="txtSalud" layoutX="349.0" layoutY="444.0" promptText="Ingrese la Salud Actual" />
+            <ComboBox fx:id="cmbEstado" layoutX="202.0" layoutY="208.0" prefWidth="150.0" promptText="Estado" />
+            <TextField fx:id="txtHidratacion" layoutX="230.0" layoutY="114.0" promptText="Nivel hidratación (0-100)" />
+            <CheckBox fx:id="chkEnvenenado" layoutX="349.0" layoutY="42.0" mnemonicParsing="false" text="Envenenado" />
+            <TextField fx:id="txtDureza" layoutX="463.0" layoutY="220.0" promptText="Dureza de piel (1-10)" />
+            <CheckBox fx:id="chkEnterrado" layoutX="538.0" layoutY="51.0" mnemonicParsing="false" text="Enterrado" />
+            <TextField fx:id="txtTransparencia" layoutX="88.0" layoutY="373.0" promptText="Nivel Transparencia (0-100)" />
+            <CheckBox fx:id="chkMaldicion" layoutX="465.0" layoutY="185.0" mnemonicParsing="false" text="Maldicion Activa" />
+            <TextField fx:id="txtNombreEntrenador" layoutX="528.0" layoutY="398.0" prefHeight="25.0" prefWidth="198.0" promptText="Ingrese el nombre del Entrenador" />
+            <TextField fx:id="txtRegion" layoutX="304.0" layoutY="348.0" prefHeight="25.0" prefWidth="178.0" promptText="Ingrese el Nombre de la region" />
+            <TextField fx:id="txtTelefono" layoutX="148.0" layoutY="263.0" promptText="Ingrese el Telefono" />
+            <Label layoutX="697.0" layoutY="59.0" text="Datos de Entrenador Pokemon" />
+            <Label layoutX="14.0" layoutY="33.0" text="Datos de Pokemon" />
+            <Button fx:id="btnRegistrar" layoutX="255.0" layoutY="423.0" mnemonicParsing="false" onAction="#onRegistrarButton" text="Registrar" />
+            <Button fx:id="btnEliminar" layoutX="237.0" layoutY="491.0" mnemonicParsing="false" onAction="#onEliminarButton" text="Eliminar" />
+            <Button fx:id="btnModificar" layoutX="330.0" layoutY="263.0" mnemonicParsing="false" onAction="#onModificarButton" text="Modificar" />
+            <Button fx:id="btnLimpiar" mnemonicParsing="false" onAction="#onLimpiarButton" text="Limpiar" />
          </children>
       </Pane>
    </children>
