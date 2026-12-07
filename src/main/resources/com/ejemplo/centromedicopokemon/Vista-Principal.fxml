@@ -27,7 +27,7 @@
             <ComboBox fx:id="cmbTipo" layoutX="398.0" layoutY="60.0" prefHeight="25.0" prefWidth="168.0" promptText="Tipo De Pokemon" />
             <TextField fx:id="txtCodigo" layoutX="14.0" layoutY="60.0" promptText="Codigo de Ingreso" />
             <TextField fx:id="txtNombrePokemon" layoutX="194.0" layoutY="60.0" prefHeight="25.0" prefWidth="185.0" promptText="Nombre del Pokemon" />
-            <ComboBox fx:id="cmbNaturaleza" layoutX="13.0" layoutY="101.0" prefWidth="150.0" promptText="Tipo de naturaleza" />
+            <ComboBox fx:id="cmbNaturaleza" layoutX="13.0" layoutY="101.0" prefHeight="25.0" prefWidth="168.0" promptText="Tipo de naturaleza" />
             <TextField fx:id="txtPeso" layoutX="194.0" layoutY="101.0" prefHeight="25.0" prefWidth="185.0" promptText="Peso (0.1 - 999.9 kg)" />
             <TextField fx:id="txtAltura" layoutX="398.0" layoutY="101.0" prefHeight="25.0" prefWidth="168.0" promptText="Altura (0.1 - 15.0m)" />
             <TextField fx:id="txtSalud" layoutX="589.0" layoutY="101.0" promptText=" Salud Actual (0 - 999)" />
@@ -38,8 +38,8 @@
             <CheckBox fx:id="chkEnterrado" layoutX="340.0" layoutY="311.0" mnemonicParsing="false" text="Enterrado" textFill="WHITE" />
             <TextField fx:id="txtTransparencia" layoutX="577.0" layoutY="250.0" prefHeight="43.0" prefWidth="158.0" promptText="Nivel Transparencia (0-100)" />
             <CheckBox fx:id="chkMaldicion" layoutX="577.0" layoutY="311.0" mnemonicParsing="false" text="Maldicion Activa" textFill="WHITE" />
-            <TextField fx:id="txtNombreEntrenador" layoutX="14.0" layoutY="392.0" prefHeight="25.0" prefWidth="198.0" promptText="Nombre Entrenador" />
-            <TextField fx:id="txtRegion" layoutX="282.0" layoutY="392.0" prefHeight="25.0" prefWidth="178.0" promptText="Ingrese el Nombre de la region" />
+            <TextField fx:id="txtNombreEntrenador" layoutX="14.0" layoutY="392.0" prefHeight="25.0" prefWidth="198.0" promptText="Nombre Entrenador/a" />
+            <TextField fx:id="txtRegion" layoutX="282.0" layoutY="392.0" prefHeight="25.0" prefWidth="178.0" promptText="Ingrese region" />
             <TextField fx:id="txtTelefono" layoutX="526.0" layoutY="392.0" promptText="Ingrese el Telefono" />
             <Label layoutX="19.0" layoutY="347.0" text="Datos Entrenador" textFill="#fffdfd">
                <font>
