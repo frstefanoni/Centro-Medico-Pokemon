@@ -1,10 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<VBox alignment="CENTER" prefHeight="449.0" prefWidth="605.0" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="com.ejemplo.centromedicopokemon.Controller.ControllerPrincipal">
+<VBox alignment="CENTER" prefHeight="600.0" prefWidth="800.0" spacing="20.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.centromedicopokemon.Controller.ControllerSecundario">
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
+   <children>
+      <Pane prefHeight="518.0" prefWidth="720.0">
+         <children>
+            <ImageView fitHeight="600.0" fitWidth="800.0" layoutX="-20.0" layoutY="-41.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@pokecenter_fondo_v3.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="6.0" layoutY="42.0" text="Pokemones Registrados" textFill="WHITE">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="248.0" layoutY="8.0" text="Centro Medico Pokemon" textFill="WHITE">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtBuscar" layoutY="69.0" prefHeight="25.0" prefWidth="190.0" promptText=" Buscador por codigo o nombre" />
+            <TableView fx:id="tblRegistrosPokemon" layoutX="116.0" layoutY="119.0" prefHeight="280.0" prefWidth="529.0">
+              <columns>
+                <TableColumn fx:id="colCodigoIngreso" prefWidth="75.0" text="Código" />
+                <TableColumn fx:id="colTipoPokemon" prefWidth="75.0" text="Tipo" />
+                  <TableColumn fx:id="colNombrePokemon" prefWidth="75.0" text="Nombre" />
+                  <TableColumn fx:id="colNombreEntrenador" prefWidth="75.0" text="Entrenador" />
+                  <TableColumn fx:id="colEstadoPokemon" prefWidth="75.0" text="Estado" />
+                  <TableColumn fx:id="colCostoTratamiento" prefWidth="75.0" text="Costo" />
+                  <TableColumn fx:id="colGravedad" prefWidth="75.0" text="Grave" />
+              </columns>
+            </TableView>
+            <Button fx:id="btnVolver" layoutX="299.0" layoutY="437.0" mnemonicParsing="false" onAction="#onVolverButton" prefHeight="30.0" prefWidth="164.0" text="Volver ">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+   </children>
 </VBox>
