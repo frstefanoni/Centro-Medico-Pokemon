@@ -24,12 +24,12 @@
                   <Image url="@pokecenter_fondo_v3.png" />
                </image>
             </ImageView>
-            <ComboBox fx:id="cmbTipo" layoutX="407.0" layoutY="60.0" prefHeight="25.0" prefWidth="158.0" promptText="Tipo De Pokemon" />
-            <TextField fx:id="txtCodigo" layoutX="28.0" layoutY="60.0" promptText="Codigo de Ingreso" />
-            <TextField fx:id="txtNombrePokemon" layoutX="203.0" layoutY="60.0" prefHeight="25.0" prefWidth="185.0" promptText="Nombre del Pokemon" />
-            <ComboBox fx:id="cmbNaturaleza" layoutX="27.0" layoutY="101.0" prefWidth="150.0" promptText="Tipo de naturaleza" />
-            <TextField fx:id="txtPeso" layoutX="203.0" layoutY="101.0" prefHeight="25.0" prefWidth="185.0" promptText="Peso (0.1 - 999.9 kg)" />
-            <TextField fx:id="txtAltura" layoutX="408.0" layoutY="101.0" prefHeight="25.0" prefWidth="158.0" promptText="Altura (0.1 - 15.0m)" />
+            <ComboBox fx:id="cmbTipo" layoutX="398.0" layoutY="60.0" prefHeight="25.0" prefWidth="168.0" promptText="Tipo De Pokemon" />
+            <TextField fx:id="txtCodigo" layoutX="14.0" layoutY="60.0" promptText="Codigo de Ingreso" />
+            <TextField fx:id="txtNombrePokemon" layoutX="194.0" layoutY="60.0" prefHeight="25.0" prefWidth="185.0" promptText="Nombre del Pokemon" />
+            <ComboBox fx:id="cmbNaturaleza" layoutX="13.0" layoutY="101.0" prefWidth="150.0" promptText="Tipo de naturaleza" />
+            <TextField fx:id="txtPeso" layoutX="194.0" layoutY="101.0" prefHeight="25.0" prefWidth="185.0" promptText="Peso (0.1 - 999.9 kg)" />
+            <TextField fx:id="txtAltura" layoutX="398.0" layoutY="101.0" prefHeight="25.0" prefWidth="168.0" promptText="Altura (0.1 - 15.0m)" />
             <TextField fx:id="txtSalud" layoutX="589.0" layoutY="101.0" promptText=" Salud Actual (0 - 999)" />
             <ComboBox fx:id="cmbEstado" layoutX="588.0" layoutY="60.0" prefWidth="150.0" promptText="Estado" />
             <TextField fx:id="txtHidratacion" layoutX="62.0" layoutY="253.0" prefHeight="43.0" prefWidth="149.0" promptText="Nivel hidratación (0-100)" />
@@ -73,6 +73,11 @@
             <Label layoutX="510.0" layoutY="223.0" text="Fantasma" textFill="#fffefe">
                <font>
                   <Font size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="286.0" layoutY="-20.0" prefHeight="27.0" prefWidth="224.0" text="Centro Medico Pokemon" textFill="WHITE">
+               <font>
+                  <Font size="18.0" />
                </font>
             </Label>
          </children>
