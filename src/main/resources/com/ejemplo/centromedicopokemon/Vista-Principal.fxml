@@ -12,16 +12,16 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<VBox alignment="CENTER" prefHeight="607.0" prefWidth="827.0" spacing="20.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.centromedicopokemon.ControllerPrincipal">
-    <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-    </padding>
+<VBox alignment="CENTER" prefHeight="600.0" prefWidth="800.0" spacing="20.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ejemplo.centromedicopokemon.Controller.ControllerPrincipal">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
    <children>
-      <Pane prefHeight="656.0" prefWidth="891.0">
+      <Pane prefHeight="540.0" prefWidth="780.0">
          <children>
-            <ImageView fitHeight="560.0" fitWidth="766.0" layoutX="20.0" layoutY="3.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="600.0" fitWidth="800.0" layoutX="-21.0" layoutY="-31.0" pickOnBounds="true">
                <image>
-                  <Image url="@../../../../../../Personalizacion/pokecenter_fondo_v3.png" />
+                  <Image url="@pokecenter_fondo_v3.png" />
                </image>
             </ImageView>
             <ComboBox fx:id="cmbTipo" layoutX="407.0" layoutY="60.0" prefWidth="150.0" promptText="Tipo De Pokemon" />
@@ -33,15 +33,15 @@
             <TextField fx:id="txtSalud" layoutX="589.0" layoutY="101.0" promptText=" Salud Actual (0 - 999)" />
             <ComboBox fx:id="cmbEstado" layoutX="588.0" layoutY="60.0" prefWidth="150.0" promptText="Estado" />
             <TextField fx:id="txtHidratacion" layoutX="62.0" layoutY="253.0" prefHeight="43.0" prefWidth="149.0" promptText="Nivel hidratación (0-100)" />
-            <CheckBox fx:id="chkEnvenenado" layoutX="62.0" layoutY="311.0" mnemonicParsing="false" text="Envenenado" />
+            <CheckBox fx:id="chkEnvenenado" layoutX="62.0" layoutY="311.0" mnemonicParsing="false" text="Envenenado" textFill="WHITE" />
             <TextField fx:id="txtDureza" layoutX="340.0" layoutY="250.0" prefHeight="43.0" prefWidth="149.0" promptText="Dureza de piel (1-10)" />
-            <CheckBox fx:id="chkEnterrado" layoutX="340.0" layoutY="311.0" mnemonicParsing="false" text="Enterrado" />
+            <CheckBox fx:id="chkEnterrado" layoutX="340.0" layoutY="311.0" mnemonicParsing="false" text="Enterrado" textFill="WHITE" />
             <TextField fx:id="txtTransparencia" layoutX="577.0" layoutY="250.0" prefHeight="43.0" prefWidth="158.0" promptText="Nivel Transparencia (0-100)" />
-            <CheckBox fx:id="chkMaldicion" layoutX="577.0" layoutY="311.0" mnemonicParsing="false" text="Maldicion Activa" />
-            <TextField fx:id="txtNombreEntrenador" layoutX="528.0" layoutY="398.0" prefHeight="25.0" prefWidth="198.0" promptText="Ingrese el nombre del Entrenador" />
-            <TextField fx:id="txtRegion" layoutX="304.0" layoutY="348.0" prefHeight="25.0" prefWidth="178.0" promptText="Ingrese el Nombre de la region" />
-            <TextField fx:id="txtTelefono" layoutX="333.0" layoutY="392.0" promptText="Ingrese el Telefono" />
-            <Label layoutX="508.0" layoutY="474.0" text="Datos Entrenador">
+            <CheckBox fx:id="chkMaldicion" layoutX="577.0" layoutY="311.0" mnemonicParsing="false" text="Maldicion Activa" textFill="WHITE" />
+            <TextField fx:id="txtNombreEntrenador" layoutX="14.0" layoutY="392.0" prefHeight="25.0" prefWidth="198.0" promptText="Nombre Entrenador" />
+            <TextField fx:id="txtRegion" layoutX="282.0" layoutY="392.0" prefHeight="25.0" prefWidth="178.0" promptText="Ingrese el Nombre de la region" />
+            <TextField fx:id="txtTelefono" layoutX="526.0" layoutY="392.0" promptText="Ingrese el Telefono" />
+            <Label layoutX="19.0" layoutY="347.0" text="Datos Entrenador" textFill="#fffdfd">
                <font>
                   <Font size="18.0" />
                </font>
@@ -51,26 +51,26 @@
                   <Font size="18.0" />
                </font>
             </Label>
-            <Button fx:id="btnRegistrar" layoutX="255.0" layoutY="423.0" mnemonicParsing="false" onAction="#onRegistrarButton" text="Registrar" />
-            <Button fx:id="btnEliminar" layoutX="237.0" layoutY="491.0" mnemonicParsing="false" onAction="#onEliminarButton" text="Eliminar" />
-            <Button fx:id="btnModificar" layoutX="675.0" layoutY="428.0" mnemonicParsing="false" onAction="#onModificarButton" text="Modificar" />
-            <Button fx:id="btnLimpiar" layoutX="134.0" layoutY="423.0" mnemonicParsing="false" onAction="#onLimpiarButton" text="Limpiar" />
-            <Label layoutX="14.0" layoutY="172.0" text="Campo Segun tipo">
+            <Button fx:id="btnRegistrar" layoutX="137.0" layoutY="466.0" mnemonicParsing="false" onAction="#onRegistrarButton" prefHeight="25.0" prefWidth="87.0" text="Registrar" />
+            <Button fx:id="btnEliminar" layoutX="364.0" layoutY="466.0" mnemonicParsing="false" onAction="#onEliminarButton" prefHeight="25.0" prefWidth="100.0" text="Eliminar" />
+            <Button fx:id="btnModificar" layoutX="246.0" layoutY="466.0" mnemonicParsing="false" onAction="#onModificarButton" prefHeight="25.0" prefWidth="100.0" text="Modificar" />
+            <Button fx:id="btnLimpiar" layoutX="502.0" layoutY="466.0" mnemonicParsing="false" onAction="#onLimpiarButton" prefHeight="25.0" prefWidth="110.0" text="Limpiar" />
+            <Label layoutX="14.0" layoutY="172.0" text="Campo Segun tipo" textFill="WHITE">
                <font>
                   <Font size="18.0" />
                </font>
             </Label>
-            <Label layoutX="28.0" layoutY="223.0" text="Agua">
+            <Label layoutX="28.0" layoutY="223.0" text="Agua" textFill="WHITE">
                <font>
                   <Font size="14.0" />
                </font>
             </Label>
-            <Label layoutX="286.0" layoutY="223.0" text="Tierra">
+            <Label layoutX="286.0" layoutY="223.0" text="Tierra" textFill="#f7f6f6">
                <font>
                   <Font size="14.0" />
                </font>
             </Label>
-            <Label layoutX="510.0" layoutY="223.0" text="Fantasma">
+            <Label layoutX="510.0" layoutY="223.0" text="Fantasma" textFill="#fffefe">
                <font>
                   <Font size="14.0" />
                </font>

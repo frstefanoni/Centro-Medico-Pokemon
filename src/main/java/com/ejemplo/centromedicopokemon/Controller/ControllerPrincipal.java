@@ -41,6 +41,15 @@ public class ControllerPrincipal {
     @FXML private TextField txtTransparencia;
     @FXML private CheckBox chkMaldicion;
 
+    @FXML
+    private void onRegistrarButton() {}
 
+    @FXML
+    private void onEliminarButton() {}
 
+    @FXML
+    private void onModificarButton() {}
+
+    @FXML
+    private void onLimpiarButton() {}
 }
