@@ -1,5 +1,14 @@
 package com.ejemplo.centromedicopokemon.Controller;
 
+
+// import por colocar
+import com.ejemplo.centromedicopokemon.Clases.CentroMedico;
+import com.ejemplo.centromedicopokemon.Clases.Pokemon;
+import com.ejemplo.centromedicopokemon.Clases.PokemonAgua;
+import com.ejemplo.centromedicopokemon.Clases.pokemonFantasma;
+import com.ejemplo.centromedicopokemon.Clases.PokemonTierra;
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 
