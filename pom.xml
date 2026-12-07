@@ -67,7 +67,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                com.ejemplo.centromedicopokemon/com.ejemplo.centromedicopokemon.HelloApplication
+                                com.ejemplo.centromedicopokemon/com.ejemplo.centromedicopokemon.Aplication.HelloApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
