@@ -38,15 +38,16 @@ public abstract class Pokemon {
     public abstract boolean esGrave();      // Determina si el caso clínico es grave según las reglas del tipo
     public abstract String getTipoNombre();
 
+    // Getters y setters para leer o actualizar los atributos desde Centromedico o el controlador
     public String getCodigoIngreso() { return codigoIngreso; }
-
-
-
-
-
-
-
-
-
-
+    public String getNombre() { return nombre; }
+    public String getNaturaleza() { return naturaleza; }
+    public double getPeso() { return peso; }
+    public double getAltura() { return altura; }
+    public int getSaludActual() { return saludActual; }
+    public String getEstado() { return estado; }
+    public void setEstado(String estado) { this.estado = estado; }
+    public String getNombreEntrenador() { return nombreEntrenador; }
+    public String getTelefonoEntrenador() { return telefonoEntrenador; }
+    public String getRegionEntrenador() { return regionEntrenador; }
 }
