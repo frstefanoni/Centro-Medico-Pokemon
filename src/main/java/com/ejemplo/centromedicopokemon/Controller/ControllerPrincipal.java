@@ -13,7 +13,7 @@ import javafx.scene.Parent;                                       // Nodo raíz 
 import javafx.scene.Scene;                                        // Escena de JavaFX
 import javafx.scene.control.*;                                    // Controles: ComboBox, TextField, CheckBox, Button, Alert
 import javafx.stage.Stage;                                        // Ventana secundaria
-
+import com.ejemplo.centromedicopokemon.Dao.PokemonDAOImpl;
 import java.io.IOException;                                       // Manejo de error al cargar FXML
 
 public class ControllerPrincipal {
@@ -53,6 +53,7 @@ public class ControllerPrincipal {
     @FXML private Button btnLimpiar;                 // Limpia los campos del formulario
 
     // Gestor del centro médico y lista observable de registros
+    private final PokemonDAOImpl dao = new PokemonDAOImpl();
     private final CentroMedico centro = new CentroMedico();
     private final ObservableList<Pokemon> registros = FXCollections.observableArrayList();
 
@@ -62,6 +63,14 @@ public class ControllerPrincipal {
         cmbTipo.setItems(FXCollections.observableArrayList("Agua", "Tierra", "Fantasma"));
         cmbNaturaleza.setItems(FXCollections.observableArrayList("Audaz", "Mansa", "Alegre", "Firme"));
         cmbEstado.setItems(FXCollections.observableArrayList("Ingresado", "En Tratamiento", "Recuperado", "Alta"));
+        try {
+            for (Pokemon p : dao.listarTodos()) {
+                centro.registros.add(p);
+            }
+        } catch (RuntimeException e) {
+            mostrarAlerta(Alert.AlertType.ERROR, "Sin conexión a BD",
+                    "No se pudo conectar a la base de datos. Los datos no se guardarán.");
+        }
         cmbEstado.setValue("Ingresado"); // Todo ingreso nuevo comienza en "Ingresado"
 
         // Habilita o bloquea los controles específicos según el tipo seleccionado
@@ -120,6 +129,7 @@ public class ControllerPrincipal {
             // Envía el registro a CentroMedico para validar reglas y límites
             String resultado = centro.registrarPokemon(nuevoPokemon);
             if ("OK".equals(resultado)) {
+                dao.insertar(nuevoPokemon);
                 registros.setAll(centro.obtenerRegistros());
                 String resumen = "Pokémon registrado: " + nuevoPokemon.getNombre()
                         + " (" + nuevoPokemon.getCodigoIngreso() + ")"
@@ -156,6 +166,7 @@ public class ControllerPrincipal {
 
         String resultado = centro.avanzarEstado(encontrado);
         if ("OK".equals(resultado)) {
+            dao.modificar(encontrado);
             cmbEstado.setValue(encontrado.getEstado());
             registros.setAll(centro.obtenerRegistros());
             mostrarAlerta(Alert.AlertType.INFORMATION, "Estado actualizado",
@@ -180,7 +191,7 @@ public class ControllerPrincipal {
                     "No existe ningún Pokémon registrado con el código " + codigo + ".");
             return;
         }
-
+        dao.eliminar(codigo);
         centro.eliminarPokemon(encontrado);
         registros.setAll(centro.obtenerRegistros());
         onLimpiarButton();

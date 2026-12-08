@@ -1,7 +1,7 @@
 package com.ejemplo.centromedicopokemon.Clases;
 
 // Clase abstracta base: no se instancia directamente, sino a través de PokemonAgua, PokemonTierra y PokemonFantasma
-public abstract class Pokemon {
+public abstract class Pokemon  implements Diagnosticable {
 
     // Atributos comunes de identificación y estado clínico del Pokémon
     private String codigoIngreso;
