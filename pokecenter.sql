@@ -1,6 +1,7 @@
 DROP DATABASE IF EXISTS pokecenter;
 CREATE DATABASE pokecenter;
 USE pokecenter;
+-- Aqui van las clases madres con sus atributos
 
 create table Entrenador
 (
@@ -11,14 +12,13 @@ telefono varchar (9) not null
 );
 
 create table Pokemon(
-
 codigoIngreso varchar(6) PRIMARY KEY,
 nombre varchar (25) not null,
 tipo VARCHAR(25) NOT NULL,
 naturaleza VARCHAR(50) NOT NULL,
 peso DOUBLE NOT NULL,
 altura DOUBLE NOT NULL,
-salud_actual INT NOT NULL,
+salud_actual INT (3) NOT NULL,
 estado VARCHAR(20) NOT NULL DEFAULT 'Ingresado',
 hidratacion INT (3),
 envenenado BOOLEAN,

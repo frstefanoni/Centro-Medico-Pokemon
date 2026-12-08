@@ -16,4 +16,7 @@ module com.ejemplo.centromedicopokemon {
 
     opens com.ejemplo.centromedicopokemon.Ejecutador to javafx.fxml;
     exports com.ejemplo.centromedicopokemon.Ejecutador;
+
+    opens com.ejemplo.centromedicopokemon.Dao to javafx.fxml;
+    exports com.ejemplo.centromedicopokemon.Dao;
 }

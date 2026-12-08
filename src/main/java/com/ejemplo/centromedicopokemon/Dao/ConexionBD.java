@@ -5,6 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class ConexionBD {
+// Aqui esta la conexion De la base de datos con el mysql
 
     private static final String URL = "jdbc:mysql://localhost:3306/pokecenter";
     private static final String USER = "root";
