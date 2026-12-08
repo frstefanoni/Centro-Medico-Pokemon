@@ -56,7 +56,7 @@ public class PokemonDAOImpl implements PokemonDAO {
 
             // Campos según tipo — solo se llenan los del tipo correcto, el resto queda null
             if (p instanceof PokemonAgua a) {
-                ps.setInt(9, a.getHidratacion());      // Desde PokemonAgua
+                ps.setInt(9, a.getNivelHidratacion());      // Desde PokemonAgua
                 ps.setBoolean(10, a.isEnvenenado());   // Desde PokemonAgua
                 ps.setNull(11, Types.INTEGER);
                 ps.setNull(12, Types.BOOLEAN);
@@ -108,7 +108,7 @@ public class PokemonDAOImpl implements PokemonDAO {
 
             // Mismo bloque instanceof que en insertar
             if (p instanceof PokemonAgua a) {
-                ps.setInt(8, a.getHidratacion());
+                ps.setInt(8, a.getNivelHidratacion());
                 ps.setBoolean(9, a.isEnvenenado());
                 ps.setNull(10, Types.INTEGER);
                 ps.setNull(11, Types.BOOLEAN);
