@@ -5,3 +5,7 @@ USE pokecenter;
 # falta el script
 
 
+
+
+
+
