@@ -191,6 +191,13 @@ public class ControllerPrincipal {
                     "No existe ningún Pokémon registrado con el código " + codigo + ".");
             return;
         }
+        Alert confirmacion = new Alert(Alert.AlertType.CONFIRMATION);
+        confirmacion.setTitle("Confirmar eliminación");
+        confirmacion.setHeaderText(null);
+        confirmacion.setContentText("¿Está seguro de eliminar al Pokémon " + encontrado.getNombre() + " (" + codigo + ")?");
+        if (confirmacion.showAndWait().orElse(ButtonType.CANCEL) != ButtonType.OK) {
+            return;
+        }
         dao.eliminar(codigo);
         centro.eliminarPokemon(encontrado);
         registros.setAll(centro.obtenerRegistros());
