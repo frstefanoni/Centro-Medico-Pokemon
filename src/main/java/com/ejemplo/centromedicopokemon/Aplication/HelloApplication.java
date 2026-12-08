@@ -18,9 +18,3 @@ public class HelloApplication extends Application {
         stage.show();
     }
 }
-// Hay que eliminar esto al final
-//para ver vista secundaria
-// FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/ejemplo/centromedicopokemon/Vista-Secundaria.fxml"));
-//para ver la vista principal
-// FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/ejemplo/centromedicopokemon/Vista-Principal.fxml"));
-// esto solo lo pongo para verificar que se vea bien las interfaces

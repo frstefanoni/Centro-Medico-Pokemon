@@ -217,29 +217,20 @@ public class ControllerPrincipal {
     private void onRegistradosButton() {
         try {
             FXMLLoader loader = new FXMLLoader(
-                    getClass().getResource("/com/ejemplo/centromedicopokemon/Vista-Secundaria.fxml")
-            );
+                    getClass().getResource("/com/ejemplo/centromedicopokemon/Vista-Secundaria.fxml"));
             Parent root = loader.load();
-            Stage stage = new Stage();
-            stage.setTitle("Pokémon Registrados - Centro Médico Pokémon");
-            stage.setScene(new Scene(root));
-            stage.show();
-        } catch (IOException | NullPointerException e) {
-            if (registros.isEmpty()) {
-                mostrarAlerta(Alert.AlertType.INFORMATION, "Registrados",
-                        "Aún no hay Pokémon registrados en el centro médico.");
-                return;
-            }
-            StringBuilder sb = new StringBuilder();
-            for (Pokemon p : registros) {
-                sb.append("• ").append(p.getCodigoIngreso())
-                        .append(" - ").append(p.getNombre())
-                        .append(" [").append(p.getTipoNombre()).append("]")
-                        .append(" | Estado: ").append(p.getEstado())
-                        .append(" | Costo: $").append(p.calcularCosto())
-                        .append("\n");
-            }
-            mostrarAlerta(Alert.AlertType.INFORMATION, "Pokémon Registrados", sb.toString());
+
+            // Pasa los registros a la tabla
+            ControllerSecundario ctrl = loader.getController();
+            ctrl.cargarRegistros(centro.obtenerRegistros());
+
+            // Cambia la escena en la misma ventana
+            Stage stage = (Stage) btnRegistrar.getScene().getWindow();
+            stage.setScene(new Scene(root, 800, 600));
+            stage.getScene().getStylesheets().add(
+                    getClass().getResource("/com/ejemplo/centromedicopokemon/estilos.css").toExternalForm());
+        } catch (IOException e) {
+            e.printStackTrace();
         }
     }
 

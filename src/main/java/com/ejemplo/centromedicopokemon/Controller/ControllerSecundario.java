@@ -25,6 +25,14 @@ public class ControllerSecundario {
     @FXML private TextField txtBuscar;                      // Campo para filtrar por código, nombre, tipo o estado
     @FXML private TableView<Pokemon> tblRegistrosPokemon;   // Tabla con los Pokémon registrados
     @FXML private Button btnVolver;                         // Botón para regresar a Vista-Principal.fxml
+    // Columnas definidas en Vista-Secundaria.fxml
+    @FXML private TableColumn<Pokemon, String> colCodigoIngreso;
+    @FXML private TableColumn<Pokemon, String> colTipoPokemon;
+    @FXML private TableColumn<Pokemon, String> colNombrePokemon;
+    @FXML private TableColumn<Pokemon, String> colNombreEntrenador;
+    @FXML private TableColumn<Pokemon, String> colEstadoPokemon;
+    @FXML private TableColumn<Pokemon, Double> colCostoTratamiento;
+    @FXML private TableColumn<Pokemon, String> colGravedad;
 
     // Lista base y lista filtrada para actualizar la tabla al escribir en txtBuscar
     private final ObservableList<Pokemon> datosBase = FXCollections.observableArrayList();
@@ -34,7 +42,14 @@ public class ControllerSecundario {
     @FXML
     public void initialize() {
         configurarColumnas(); // Crea y enlaza las columnas de la tabla si aún no están definidas en el FXML
-
+// Enlaza cada columna del FXML con el dato del Pokemon
+        colCodigoIngreso.setCellValueFactory(data -> new SimpleStringProperty(data.getValue().getCodigoIngreso()));
+        colTipoPokemon.setCellValueFactory(data -> new SimpleStringProperty(data.getValue().getTipoNombre()));
+        colNombrePokemon.setCellValueFactory(data -> new SimpleStringProperty(data.getValue().getNombre()));
+        colNombreEntrenador.setCellValueFactory(data -> new SimpleStringProperty(data.getValue().getNombreEntrenador()));
+        colEstadoPokemon.setCellValueFactory(data -> new SimpleStringProperty(data.getValue().getEstado()));
+        colCostoTratamiento.setCellValueFactory(data -> new SimpleDoubleProperty(data.getValue().calcularCosto()).asObject());
+        colGravedad.setCellValueFactory(data -> new SimpleStringProperty(data.getValue().esGrave() ? "Sí" : "No"));
         tblRegistrosPokemon.setItems(datosFiltrados); // Asigna la lista filtrable a la tabla
 
         // Filtra automáticamente cada vez que el usuario escribe en txtBuscar
