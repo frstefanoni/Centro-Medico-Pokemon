@@ -66,7 +66,7 @@ public class PokemonDAOImpl implements PokemonDAO {
                 // PokemonTierra
                 ps.setNull(9, Types.INTEGER);
                 ps.setNull(10, Types.BOOLEAN);
-                ps.setInt(11, t.getDureza());
+                ps.setInt(11, t.getDurezaPiel());
                 ps.setBoolean(12, t.isEnterrado());
                 ps.setNull(13, Types.INTEGER);
                 ps.setNull(14, Types.BOOLEAN);
@@ -76,8 +76,8 @@ public class PokemonDAOImpl implements PokemonDAO {
                 ps.setNull(10, Types.BOOLEAN);
                 ps.setNull(11, Types.INTEGER);
                 ps.setNull(12, Types.BOOLEAN);
-                ps.setInt(13, f.getTransparencia());
-                ps.setBoolean(14, f.isMaldicion());
+                ps.setInt(13, f.getNivelTransparencia());
+                ps.setBoolean(14, f.isMaldicionActiva());
             }
 
             // Foreing Key que conecta el pokémon con su entrenador en la Base Datos
@@ -118,7 +118,7 @@ public class PokemonDAOImpl implements PokemonDAO {
             } else if (p instanceof PokemonTierra t) {
                 ps.setNull(8, Types.INTEGER);
                 ps.setNull(9, Types.BOOLEAN);
-                ps.setInt(10, t.getDureza());
+                ps.setInt(10, t.getDurezaPiel());
                 ps.setBoolean(11, t.isEnterrado());
                 ps.setNull(12, Types.INTEGER);
                 ps.setNull(13, Types.BOOLEAN);
@@ -127,8 +127,8 @@ public class PokemonDAOImpl implements PokemonDAO {
                 ps.setNull(9, Types.BOOLEAN);
                 ps.setNull(10, Types.INTEGER);
                 ps.setNull(11, Types.BOOLEAN);
-                ps.setInt(12, f.getTransparencia());
-                ps.setBoolean(13, f.isMaldicion());
+                ps.setInt(12, f.getNivelTransparencia());
+                ps.setBoolean(13, f.isMaldicionActiva());
             }
 
             ps.setInt(14, idEntrenador);
