@@ -12,5 +12,10 @@ public class ControllerSecundario {
     @FXML
     private void onVolverButton() {
         // Bryan: lógica para volver a Vista Principal
+
+
+
+
+
     }
 }
