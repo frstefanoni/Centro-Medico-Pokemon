@@ -19,7 +19,7 @@ public class PokemonFantasma extends Pokemon {
 
     @Override
     public double calcularCosto() {
-        double costo = 15000; // Costo base de atención para tipo Fantasma
+        double costo = 15000; // Costo base de atención para pokemon tipo Fantasma
         if (maldicionActiva) costo += 6000;     // Recargo si tiene maldición activa
         if (nivelTransparencia > 80) costo += 2000; // Recargo si la transparencia supera 80
         return costo;

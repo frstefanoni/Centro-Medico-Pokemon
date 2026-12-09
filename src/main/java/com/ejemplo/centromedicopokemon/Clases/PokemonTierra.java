@@ -4,7 +4,7 @@ package com.ejemplo.centromedicopokemon.Clases;
 public class PokemonTierra extends Pokemon {
 
     private int durezaPiel;     // Nivel de dureza de la piel (ej. 1 a 10)
-    private boolean enterrado;  // Indica si el Pokémon está enterrado o con sedimentos
+    private boolean enterrado;  // Indica si el Pokémon está enterrado bajo tierra ejemplo: diglet
 
     // Constructor: recibe datos comunes + datos propios de PokemonTierra
     public PokemonTierra(String codigoIngreso, String nombre, String naturaleza,

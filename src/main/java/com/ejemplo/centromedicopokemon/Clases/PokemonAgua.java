@@ -4,7 +4,7 @@ package com.ejemplo.centromedicopokemon.Clases;
 public class PokemonAgua extends Pokemon {
 
     private int nivelHidratacion; // Porcentaje o nivel de hidratación del Pokémon de Agua
-    private boolean envenenado;   // Indica si el Pokémon presenta estado envenenado
+    private boolean envenenado;   // Indica si el Pokémon Esta en estado envenenado
 
     // Constructor: recibe datos comunes + datos propios de PokemonAgua
     public PokemonAgua(String codigoIngreso, String nombre, String naturaleza,
@@ -19,7 +19,7 @@ public class PokemonAgua extends Pokemon {
 
     @Override
     public double calcularCosto() {
-        double costo = 10000; // Costo base de atención para tipo Agua
+        double costo = 10000; // Costo base de atención para  Pokemon tipo Agua
         if (envenenado) costo += 5000;       // Recargo si está envenenado
         if (nivelHidratacion < 30) costo += 3000; // Recargo si la hidratación es baja
         return costo;

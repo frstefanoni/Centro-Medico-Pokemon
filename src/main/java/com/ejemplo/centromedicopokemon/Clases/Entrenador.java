@@ -3,7 +3,7 @@ package com.ejemplo.centromedicopokemon.Clases;
 // Representa al entrenador o entrenadora responsable de los Pokémon ingresados
 public class Entrenador {
 
-    private int id;          // Identificador único (útil para BD / DAO; 0 si aún no tiene asignado)
+    private int id;          // Identificador único (útil para Base de Datos / DAO; 0 si aún no tiene asignado)
     private String nombre;   // Nombre del entrenador/a
     private String region;   // Región de origen del entrenador
     private String telefono; // Teléfono de contacto (9 dígitos)

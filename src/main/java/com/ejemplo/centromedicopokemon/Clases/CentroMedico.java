@@ -4,14 +4,14 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-// Clase gestora del centro médico: controla registros, validaciones, límites y estados
+// Clase gestora del centro médico: Controla Los registros, validaciones, límites y estados de los Pokemon
 public class CentroMedico {
 
 
     // Orden válido de estados clínicos del Pokémon
     private static  final List<String> ESTADOS_ORDEN = List.of("Ingresado", "En Tratamiento", "Recuperado", "Alta" );
 
-    // Lista en memoria de Pokémon resgistrados en el centro
+    // Lista de memoria que contiene los Pokémon registrados en el Centro Medico
     public final List<Pokemon> registros = new ArrayList<>();
 
     // Devuelve una vista de solo lectura de los Pokémon registrados
@@ -19,15 +19,15 @@ public class CentroMedico {
         return Collections.unmodifiableList(registros);
     }
 
-    // Valida y registra un nuevo Pokémon; devuelve "OK" si se guarda o un mensaje de error
+    // Valida y registra un nuevo Pokémon; Muestra un mesaje de "OK" si se guarda o un mensaje de error si no
     public String registrarPokemon(Pokemon pokemon) {
         if (pokemon == null) {
             return "Debe ingresar los datos del Pokémon.";
         }
 
-        // Validación de campos obligatorios y rangos comunes
+        // Validación de campos obligatorios y rangos comunes del pokemon
         if (esVacio(pokemon.getNombre()) || esVacio(pokemon.getNaturaleza())) {
-            return "El nombre y la naturaleza del Pokémon son obligatorios.";
+            return "El nombre y la naturaleza del Pokémon son obligatorios y no pueden estar vacios.";
         }
         if (!List.of("Audaz", "Mansa", "Alegre", "Firme").contains(pokemon.getNaturaleza())) {
             return "La naturaleza debe ser Audaz, Mansa, Alegre o Firme.";
@@ -42,7 +42,7 @@ public class CentroMedico {
             return "La salud actual debe estar entre 0 y 999.";
         }
         if (esVacio(pokemon.getNombreEntrenador()) || esVacio(pokemon.getRegionEntrenador())) {
-            return "El nombre y la región del entrenador son obligatorios.";
+            return "El nombre y la región del entrenador son obligatorios y no pueden estar vacios.";
         }
         if (pokemon.getTelefonoEntrenador() == null || !pokemon.getTelefonoEntrenador().matches("[0-9]{9}")) {
             return "El teléfono del entrenador debe tener exactamente 9 dígitos.";
@@ -51,7 +51,7 @@ public class CentroMedico {
         // Validación de formato y unicidad del código de ingreso (2 letras mayúsculas + 4 dígitos)
         String codigo = pokemon.getCodigoIngreso();
         if (codigo == null || !codigo.matches("[A-Z]{2}[0-9]{4}")) {
-            return "El código de ingreso debe tener 2 letras mayúsculas y 4 dígitos (ej. PK0001).";
+            return "El código de ingreso debe tener al menos 2 letras mayúsculas al inicio y 4 dígitos al final (ej. PK0001).";
         }
         for (Pokemon actual : registros) {
             if (actual.getCodigoIngreso().equalsIgnoreCase(codigo)) {
@@ -67,7 +67,7 @@ public class CentroMedico {
             }
         }
         if (porEntrenador >= 5) {
-            return "El entrenador ya alcanzó el límite máximo de 5 Pokémon.";
+            return "El entrenador ya alcanzó el límite máximo de 5 Pokémon registrados en el Centro Medico.";
         }
 
         // Límite máximo de 6 Pokémon activos (sin estado "Alta") por tipo

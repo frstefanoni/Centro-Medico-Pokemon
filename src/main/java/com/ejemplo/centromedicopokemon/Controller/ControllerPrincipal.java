@@ -68,7 +68,7 @@ public class ControllerPrincipal {
                 centro.registros.add(p);
             }
         } catch (RuntimeException e) {
-            mostrarAlerta(Alert.AlertType.ERROR, "Sin conexión a BD",
+            mostrarAlerta(Alert.AlertType.ERROR, "Sin conexión a Base de Datos ",
                     "No se pudo conectar a la base de datos. Los datos no se guardarán.");
         }
         cmbEstado.setValue("Ingresado"); // Todo ingreso nuevo comienza en "Ingresado"

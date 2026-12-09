@@ -18,7 +18,9 @@ public abstract class Pokemon  implements Diagnosticable {
     private String telefonoEntrenador;
 
     // Constructor protegido para que las subclases inicialicen los datos comunes
-    protected Pokemon(String codigoIngreso, String nombre, String naturaleza, double peso, double altura, int saludActual, String nombreEntrenador, String regionEntrenador, String telefonoEntrenador){
+    protected Pokemon(String codigoIngreso, String nombre, String naturaleza, double peso,
+                      double altura, int saludActual, String nombreEntrenador, String regionEntrenador,
+                      String telefonoEntrenador){
 
 
         this.codigoIngreso = codigoIngreso;
